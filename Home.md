@@ -24,7 +24,7 @@ These instructions were written using a default install of Ubuntu 12.04 LTS.
 ### Field 3D
 * cd to the unpacked Field3D directory
 * sudo gedit /usr/include/OpenEXR/ImathRoots.h
- * Change <ImathMath.h> to "ImathMath.h" [Issue #13](https://github.com/imageworks/Field3D/issues/13)
+ * Change \<ImathMath.h\> to "ImathMath.h" [Issue #13](https://github.com/imageworks/Field3D/issues/13)
 * scons do64=1
 * sudo cp -R install/linux2/m64/release/include/* /usr/local/include/
 * sudo cp install/linux2/m64/release/lib/* /usr/local/lib/
