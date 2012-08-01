@@ -44,9 +44,9 @@ These instructions were written using a default install of Ubuntu 12.04 LTS.
 #### Build PVR
 * cd libpvr dir
 * We need to install [python2.6](http://askubuntu.com/questions/125342/how-can-i-install-python-2-6-on-12-04)
-** sudo add-apt-repository ppa:fkrull/deadsnakes
-** sudo apt-get update
-** sudo apt-get install python2.6 python2.6-dev
+ * sudo add-apt-repository ppa:fkrull/deadsnakes
+ * sudo apt-get update
+ * sudo apt-get install python2.6 python2.6-dev
 * export PVR_PYTHON_PATH=~/pythonLibs 
 * scons pyinstall
 
